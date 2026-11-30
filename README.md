@@ -31,6 +31,17 @@
 
 </div>
 
+## Running backend tests
+
+Install the project dependencies and run the FastAPI route tests with pytest:
+
+```bash
+pip install -r requirements.txt
+python -m pytest
+```
+
+The tests cover the root redirect, static activity page, activity listing, signup, and unregister routes.
+
 ---
 
 &copy; 2025 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
